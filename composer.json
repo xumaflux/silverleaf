@@ -1,0 +1,59 @@
+{
+  "name": "xumaflux/silverleaf",
+  "description": "Easily monitor and log database queries across different connections.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Leonardo Yanes Batista"
+    }
+  ],
+  "require": {
+    "php": "^8.3",
+    "illuminate/config": "^13.0",
+    "illuminate/container": "^13.0",
+    "illuminate/contracts": "^13.0",
+    "illuminate/database": "^13.0",
+    "illuminate/log": "^13.0",
+    "illuminate/support": "^13.0",
+    "psr/log": "^3.0"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.33",
+    "phpstan/phpstan": "^2.4",
+    "phpstan/phpstan-deprecation-rules": "^2.0",
+    "phpstan/phpstan-phpunit": "^2.1",
+    "phpstan/phpstan-strict-rules": "^2.1",
+    "phpunit/phpunit": "^13.2"
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit --testdox",
+    "lint": "vendor/bin/pint --parallel --format=txt",
+    "analyse": "vendor/bin/phpstan analyse --memory-limit=1G"
+  },
+  "autoload": {
+    "psr-4": {
+      "Xumaflux\\Silverleaf\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Xumaflux\\Silverleaf\\SilverleafServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
