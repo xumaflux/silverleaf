@@ -1,6 +1,6 @@
 {
   "name": "xumaflux/silverleaf",
-  "description": "Easily monitor and log database queries across different connections.",
+  "description": "Easily monitor and log Laravel database queries across different connections.",
   "type": "library",
   "license": "MIT",
   "authors": [
